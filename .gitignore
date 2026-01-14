@@ -1,0 +1,27 @@
+# Python Bloat
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment (Crucial: never upload this)
+venv/
+env/
+.env
+
+# Database (Never upload user data)
+*.db
+attendance.db
+
+# IDE Settings (VS Code / Pycharm specific)
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project Specific
+# Keep the 'data/faces' folder structure, but ignore the actual photos
+data/faces/*
+!data/faces/.gitkeep

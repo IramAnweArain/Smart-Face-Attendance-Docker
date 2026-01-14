@@ -1,0 +1,7 @@
+venv
+__pycache__
+.git
+.vscode
+attendance.db
+data/faces/*
+!data/faces/.keep
